@@ -3,9 +3,13 @@
 Labels are just like the book's chapters, they define parts in your game.
 
 `var script = {
+
     "Start"</span>:[
+
         "This is a statement."
+
     ]
+
 }`
 
 See that "Start" string? That's how a label is defined. Your game will always start in that "Start" label and every game must have one
@@ -15,12 +19,21 @@ Inside it, you'll see a statement, which are the lines that tell your story and 
 As labels are as chapters, you can have as many as you want!
 
 `var script = {
+
     "Start":[
+
         "This is a statement.",
+
 	"jump mylabel"
+
     ],
+
     "mylabel":[
+
 	"This is another statement.",
+
 	"Pretty easy huh?"
+
     ]
+
 }`
